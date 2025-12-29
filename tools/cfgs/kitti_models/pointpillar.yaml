@@ -5,7 +5,7 @@ DATA_CONFIG:
     POINT_CLOUD_RANGE: [0, -39.68, -3, 69.12, 39.68, 1]
     DATA_PROCESSOR:
         - NAME: mask_points_and_boxes_outside_range
-          REMOVE_OUTSIDE_BOXES: True
+          REMOVE_OUTSIDE_BOXES: False
 
         - NAME: shuffle_points
           SHUFFLE_ENABLED: {
